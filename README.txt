@@ -1,4 +1,4 @@
-CSY2089 Assignment 2 - A+ Upgrade Notes
+CSY2089 Assignment 2 - Notes
 
 Default staff/admin login:
 Username: admin
@@ -26,7 +26,7 @@ Code quality improvements:
 - Controllers used for jobs, categories, users, clients and enquiries.
 - DatabaseTable abstraction used instead of repeating SQL everywhere.
 - Shared public and admin layout templates reduce repeated HTML.
-- Updated import.sql includes all tables and test data.
+- import.sql includes all tables and test data.
 
 Syntax check:
 All PHP files were checked using php -l and no syntax errors were reported.
